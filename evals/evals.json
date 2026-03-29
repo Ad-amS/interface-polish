@@ -1,0 +1,23 @@
+{
+  "skill_name": "interface-polish",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Build me a task management app dashboard in React with Tailwind. It should have a sidebar with navigation (Home, Tasks, Calendar, Settings), a main content area showing today's tasks as a list with checkboxes, task names, due times, and priority tags. Include a header with a search bar and user avatar. Make it look professional.",
+      "expected_output": "A polished React component using Tailwind with consistent icon styles, clean alignment (2-3 vertical rules), proper typographic hierarchy, metadata tokenized as pills, systematic spacing, and a visually clear primary action.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Create a settings page for a SaaS product. It needs sections for Profile (name, email, avatar upload), Notifications (toggle switches for email, push, SMS), and Billing (current plan display, upgrade button, payment method). Use React with Tailwind.",
+      "expected_output": "A clean settings layout with consistent form styling, proper section separation (generous whitespace between groups), aligned labels and inputs, one clear primary CTA (upgrade), subtle dividers or spacing-only separation, and cohesive color system.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I have a mobile-style todo app that looks OK but feels amateurish. Can you build me a refined version? It should show a list of tasks with categories (Work, Personal), a floating create button, and a bottom navigation bar with Home, Calendar, and Profile tabs. React + Tailwind, mobile viewport.",
+      "expected_output": "A mobile-optimized component with FAB positioned bottom-right, consistent outline icons in bottom nav, category labels as subtle tokens/pills, clean 2-column alignment, spacing from a 4px scale, and the refinement philosophy visible in every detail.",
+      "files": []
+    }
+  ]
+}
